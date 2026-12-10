@@ -1,22 +1,25 @@
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Caroline+Kays..&hearts;++;Computer+Science+Graduate,;Active+Learner/Researcher,;Love+to+learn+new+things..<3"></a>
-</p>
+# Hello, I'm Caroline!
 
-<hr>
-<pre>
-- 👋 Hi, I’m Caroline 
-- ✨ Western Washington U Alumni
-- 👀 Graduted with a BS in CS
-- 🌱 I love taking care of plants,
-- 🏋️‍♀️ staying active lifting weights, 
-- 🕹️ playing video games, 
-- 👩‍💻 and coding accessible projects! 
-</pre>
-<hr>
+### Entry-Level Front-End Developer
 
 
-<!---
-CarolineKYZ/CarolineKYZ is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Computer Science graduate focused on building responsive, accessible, and user-friendly web experiences.
+
+
+<img src="https://img.shields.io/badge/JavaScript-e0f2fe?style=for-the-badge">
+<img src="https://img.shields.io/badge/React-e0f2fe?style=for-the-badge">
+<img src="https://img.shields.io/badge/HTML_&_CSS-e0f2fe?style=for-the-badge">
+
+<br>
+<br>
+
+<img src="https://i.pinimg.com/736x/2a/8f/41/2a8f41e4b249f8e5e4b212b71c2409c4.jpg" alt="banner image" width="695">
+
+<br>
+<br>
+
+![](https://komarev.com/ghpvc/?username=CarolineKYZ&color=e0f2fe&style=for-the-badge)
+
+</div>
