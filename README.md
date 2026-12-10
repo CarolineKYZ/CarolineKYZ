@@ -1,12 +1,14 @@
 <div align="center">
 
-# Hello, I'm Caroline!
+<a href="https://github.com/whiteSHADOW1234/TypingSVG"><img src="https://typingsvg.vercel.app/api/svg?height=60&pause=10000&border=false&cursorStyle=underline&lines=%5B%7B%22text%22%3A%22Hello%2C+I%27m+Caroline%21%22%2C%22typingSpeed%22%3A0.16666666666666666%2C%22deleteSpeed%22%3A0.1%7D%5D" alt="Typing SVG" /></a>
 
-### Entry-Level Front-End Developer
+---
 
+<p>
+  <strong>Entry-Level Front-End Developer</strong>
+</p>
 
-Computer Science graduate focused on building responsive, accessible, and user-friendly web experiences.
-
+<p>Computer Science graduate focused on building responsive, accessible, and user-friendly web experiences.</p>
 
 <img src="https://img.shields.io/badge/JavaScript-e0f2fe?style=for-the-badge">
 <img src="https://img.shields.io/badge/React-e0f2fe?style=for-the-badge">
@@ -22,4 +24,8 @@ Computer Science graduate focused on building responsive, accessible, and user-f
 
 ![](https://komarev.com/ghpvc/?username=CarolineKYZ&color=e0f2fe&style=for-the-badge)
 
+---
 </div>
+
+
+
