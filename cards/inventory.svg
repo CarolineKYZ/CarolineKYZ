@@ -14,7 +14,7 @@
     </text>
 
     <!-- Description -->
-    <text x="25" y="78"font-family="Arial, sans-serif" font-size="14" fill="#475569">
+    <text x="25" y="78" font-family="Arial, sans-serif" font-size="14" fill="#475569">
 
         <tspan x="25" dy="0">
             A responsive inventory management application
@@ -31,7 +31,7 @@
     </text>
 
     <!-- Divider -->
-    <line x1="20" y1="138" x2="480" y2="138"stroke="#e5e7eb"/>
+    <line x1="20" y1="138" x2="480" y2="138" stroke="#e5e7eb"/>
 
     <!-- Badges -->
     <g font-family="monospace" font-size="11" text-anchor="middle">
