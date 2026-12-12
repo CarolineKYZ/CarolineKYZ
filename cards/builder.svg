@@ -1,7 +1,3 @@
-<!DOCTYPE html>
-<html>
-<body>
-
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="190" viewBox="0 0 500 190">
 
     <!-- Background -->
@@ -52,6 +48,3 @@
         </text>
     </g>
 </svg>
-
-</body>
-</html>
