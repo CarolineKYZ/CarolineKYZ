@@ -27,5 +27,19 @@
 ---
 </div>
 
+<div align="center">
+
+  <a href="[](https://github.com/CarolineKYZ/JavaScript-Demo)">
+    <img src="./cards/inventory.svg"
+         width="49%" alt="Inventory App">
+  </a>
+
+  <a href="[](https://github.com/CarolineKYZ/Github-ReadMe-Builder)">
+    <img src="./cards/builder.svg"
+         width="49%" alt="README Builder">
+  </a>
+
+
+</div>
 
 
