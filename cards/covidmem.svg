@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="190" viewBox="0 0 500 190">
+
+    <!-- Background -->
+    <rect x="1" y="1" width="498" height="188" rx="12" fill="#ffffff" stroke="#d8dee4"/>
+
+    <!-- Icon -->
+    <rect x="20" y="18" width="35" height="35" rx="7" fill="#f0f5ff"/>
+    
+    <path d="M30 29 L24 35 L30 41 M44 29 L50 35 L44 41 M40 26 L34 44" fill="none" stroke="#475569" stroke-width="2"/>
+
+    <!-- Title -->
+    <text x="68" y="42" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#24292f">
+        Covid Memories
+    </text>
+
+    <!-- Description -->
+    <text x="25" y="78"font-family="Arial, sans-serif" font-size="14" fill="#475569">
+
+        <tspan x="25" dy="0">
+            A full-stack web application that curates and plays 
+        </tspan>
+
+        <tspan x="25" dy="21">
+            audio reflections recorded during the early days 
+        </tspan>
+
+        <tspan x="25" dy="21">
+            of the COVID-19 pandemic.
+        </tspan>
+
+    </text>
+
+    <!-- Divider -->
+    <line x1="20" y1="138" x2="480" y2="138"stroke="#e5e7eb"/>
+
+    <!-- Badges -->
+    <g font-family="monospace" font-size="11" text-anchor="middle">
+
+        <rect x="20" y="151" width="90" height="23" rx="4" fill="#f0f5ff" stroke="#dbe4f0"/>
+        <text x="65" y="166" fill="#475569">
+            JavaScript
+        </text>
+
+        <rect x="118" y="151" width="57" height="23" rx="4" fill="#f0f5ff" stroke="#dbe4f0"/>
+        <text x="146.5" y="166" fill="#475569">
+            HTML
+        </text>
+
+        <rect x="183" y="151" width="48" height="23" rx="4" fill="#f0f5ff" stroke="#dbe4f0"/>
+        <text x="207" y="166" fill="#475569">
+            CSS
+        </text>
+
+        <rect x="239" y="151" width="86" height="23" rx="4" fill="#f0f5ff" stroke="#dbe4f0"/>
+        <text x="280" y="166" fill="#475569">
+            MongoDB
+        </text>
+        
+        <rect x="334" y="151" width="89" height="23" rx="4" fill="#edf8f0" stroke="#dbe4f0"/>
+        <text x="378" y="166" fill="#a4dbb6">
+            Completed
+        </text>
+    </g>
+</svg>
+
+</body>
+</html>

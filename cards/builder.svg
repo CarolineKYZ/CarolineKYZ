@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="190" viewBox="0 0 500 190">
+
+    <!-- Background -->
+    <rect x="1" y="1" width="498" height="188" rx="12" fill="#ffffff" stroke="#d8dee4"/>
+
+    <!-- Icon -->
+    <rect x="20" y="18" width="35" height="35" rx="7" fill="#f0f5ff"/>
+    
+    <path d="M30 29 L24 35 L30 41 M44 29 L50 35 L44 41 M40 26 L34 44" fill="none" stroke="#475569" stroke-width="2"/>
+
+    <!-- Title -->
+    <text x="68" y="42" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#24292f">
+        README Builder
+    </text>
+
+    <!-- Description -->
+    <text x="25" y="78"font-family="Arial, sans-serif" font-size="14" fill="#475569">
+
+        <tspan x="25" dy="0">
+            A guided editor for creating customized GitHub profile
+        </tspan>
+
+        <tspan x="25" dy="21">
+            READMEs with live previews.
+        </tspan>
+
+    </text>
+
+    <!-- Divider -->
+    <line x1="20" y1="138" x2="480" y2="138"stroke="#e5e7eb"/>
+
+    <!-- Badges -->
+    <g font-family="monospace" font-size="11" text-anchor="middle">
+
+        <rect x="20" y="151" width="62" height="23" rx="4" fill="#f0f5ff" stroke="#dbe4f0"/>
+        <text x="51" y="166" fill="#475569">
+            React
+        </text>
+
+        <rect x="92" y="151" width="60" height="23" rx="4" fill="#f0f5ff" stroke="#dbe4f0"/>
+        <text x="122" y="166" fill="#475569">
+            Vite
+        </text>
+
+        <rect x="165" y="151" width="80" height="23" rx="4" fill="#fff5e5" stroke="#dbe4f0"/>
+        <text x="204" y="166" fill="#ffc266">
+            Ongoing
+        </text>
+    </g>
+</svg>
+
+</body>
+</html>
